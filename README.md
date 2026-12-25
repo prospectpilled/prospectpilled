@@ -3,9 +3,9 @@
 <p align="center">
   <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ab6cc02b-28d5-476c-a596-a23d0a330fdd/dikiwmm-e4db238a-0045-47da-9143-75f9218cfd10.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2FiNmNjMDJiLTI4ZDUtNDc2Yy1hNTk2LWEyM2QwYTMzMGZkZFwvZGlraXdtbS1lNGRiMjM4YS0wMDQ1LTQ3ZGEtOTE0My03NWY5MjE4Y2ZkMTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.-gd6R077pkrtSwvpWGUDeD-fnjeHKuFPcXMkVOK31Hg" />
 <p align="center">
-MIYAMI / NORTON / FURINA ☆
+MIYAMI / SCOTT / LEON ☆
 <p align="center">
-he / him ; 19 , 09.21 ; franco - american . . . transmasc, bisexual demiromantic
+he / him ; 19 , 09.21 ; franco - american . . . transmasc, bisexual demiromantic | c-did system
 <p align="center">
 18+ server only, usually walkin around the map or on my priv island. w2i, usually off-tab or making ponies so apologies if i miss a msg ! c+h always welcome <3
   <p align="center">
